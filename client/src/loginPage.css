@@ -11,6 +11,12 @@
     margin: 5px;
 }
 
+.login-page-wrapper{
+    padding: 5px;
+    margin: auto auto;
+    width: 100%;
+}
+
 body{
     background-color: #FAF9F6;
 }
@@ -19,7 +25,7 @@ body{
 .header-wrapper{
     padding: 20px;
     border-radius: 10px;
-    width: 100%;
+    width: 99.4%;
     position: fixed;
     box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
 }
@@ -57,6 +63,51 @@ body{
     outline: none;
 }
 
+.login-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    box-sizing: border-box;
+    border-radius: 10px;
+    top:200px;
+    width: 40%;
+    padding: 10px 10px;
+    margin: 20px;
+    background-color: #FAF9F6;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    left: 0;
+}
+main{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: auto auto;
+}
+
+.login-container ul{
+    align-self: flex-start;
+    list-style: none;
+    font-size: small;
+}
+
+.login-container table td input{
+    border: 1px solid blue;
+    outline: none;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.login-container button{
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+}
+
 .logo{
     margin-bottom:10px;
     color: blue;
@@ -88,4 +139,13 @@ main h3{
     border-radius: 10px;
     margin: 5px;
 }
+.header-wrapper{
+    width: 97.5%;
+   
+}
+
+.login-container{
+    width: 90%;
+}
+
 }

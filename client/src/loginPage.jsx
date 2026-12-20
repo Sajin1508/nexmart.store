@@ -1,4 +1,5 @@
 import {Link} from 'react-router-dom'
+import './loginPage.css'
 
 function LoginPage(){
     return(
@@ -23,8 +24,22 @@ function LoginPage(){
         </div>
         <main>
                 <div className='login-container'>
-                    <input type='text'/>
-                    <input type='password'/>
+                    <h3>Login/SignUp</h3>
+                    <table>
+                      <tr>
+                        <td><label>Phone/Email : </label></td>
+                       <td><input type='text'/></td>
+                      </tr>
+                      <tr>
+                        <td><label>Password : </label></td>
+                        <td><input type='password'/></td>
+                      </tr>
+                    </table>
+                    <button>Login</button>
+                    <ul>
+                        <li>New User ? SignUp</li>
+                        <li>Forgot Password ?</li>
+                    </ul>
                 </div>
         </main>
         </div>
