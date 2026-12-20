@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    font-family:"Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header-wrapper{
+    padding: 20px;
+    border-bottom: 1px solid black;
+    width: 100vw;
+}
+
+.header-wrapper header nav ul{
+    list-style: none;
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.desktop-nav-items{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+
+.header-wrapper header nav ul li:hover{
+    cursor: pointer;
+
+}
+
+.nav-search-bar{
+    min-width: 50%;
+    width: 500px;
+    padding:5px 0 5px 10px;
+    border: 1px solid blue;
+    border-radius: 10px;
+    outline: none;
+}
+
+.logo{
+    margin-bottom:10px;
+}
+
+.categories-container{
+    padding: 20px;
+}
+
+.categories ul{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    list-style: none;
+    justify-content: baseline;
+}
+
+.categories ul li{
+    border-bottom: 2px solid transparent;
+}
+
+.categories ul li:hover{
+    border-bottom: 2px solid blue;
+}
+
+main h3{
+    padding: 20px;
+}
+
+.products-container{
+    padding: 20px;
+}
+
+.horizontal-line{
+    width: 100vw;
+    border-bottom: 1px solid black;
+}
+
+/*Mobile Site*/
+@media screen and (max-width:750px){
+    .nav-search-bar{
+    width: 100%;
+    padding:5px 0 5px 10px;
+    border: 1px solid blue;
+}
+.header-wrapper header nav ul{
+    justify-content: space-evenly;
+}
+.categories ul{
+    overflow-x: auto;
+    justify-content: space-around;
+}
+.categories ul::-webkit-scrollbar{
+    display: none;
+}
+   
+}
