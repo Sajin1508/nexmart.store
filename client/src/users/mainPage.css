@@ -31,6 +31,23 @@ body{
     justify-content: space-between;
 }
 
+.header-wrapper header nav ul li button{
+    padding: 3px 7px;
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.header-wrapper header nav ul li button a{
+    text-decoration: none;
+}
+
+
+.login-modal{
+    margin: 20px;
+    display: none;
+}
+
 .desktop-nav-items{
     display: flex;
     flex-direction: row;
@@ -110,6 +127,13 @@ main h3{
 main h3{
     font-size: medium;
 }
+.header-wrapper header nav ul li button{
+    padding: 3px 7px;
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: 5px;
+}
    
 }
 
@@ -120,6 +144,7 @@ main h3{
     margin: 0;
     background-color: black;
     color: white;
+    border-radius: 10px;
 }
 .footer-container ul{
     list-style: none;

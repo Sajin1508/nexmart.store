@@ -1,4 +1,5 @@
 import './mainPage.css'
+import {Link} from 'react-router-dom'
 
 function MainPage(){
     return(
@@ -12,14 +13,24 @@ function MainPage(){
                     <ul>
                         <li><input type="text" className='nav-search-bar' placeholder='Search For Products'/></li>
                         <div className='desktop-nav-items'>
-                        <li>Login</li>
-                        <li>More</li>
-                        <li>Cart</li>
-                        <li>Wallet</li>
+                        <li><button className='open-login-modal'><Link to={'/login'}>Login</Link></button></li>
+                        <li><button>More</button></li>
+                        <li><button>Cart</button></li>
+                        <li><button>Wallet</button></li>
                         </div>
                     </ul>
                 </nav>
             </header>
+        </div>
+         <div className='login-modal'>
+                        <ul>
+                            <li>My Profile</li>
+                            <li>Nexmart Pass</li>
+                            <li>Orders</li>
+                            <li>Wishlist</li>
+                            <li>Rewards</li>
+                            <li>24 X 7 Customer Support</li>
+                        </ul>
         </div>
         
         <section className='categories-container'>
