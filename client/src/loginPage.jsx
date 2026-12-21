@@ -1,28 +1,15 @@
 import {Link} from 'react-router-dom'
+import NavBar from './navBar';
 import './loginPage.css'
 
 function LoginPage(){
     return(
-        <div className='login-page-wrapper'>
-        <div className="header-wrapper">
-            <header>
-                <nav>
-                    <div className='logo'>
-                        <a>Nexmart</a>
-                    </div>
-                    <ul>
-                        <li><input type="text" className='nav-search-bar' placeholder='Search For Products'/></li>
-                        <div className='desktop-nav-items'>
-                        <li><button className='open-login-modal'><Link to={'/login'}>Login</Link></button></li>
-                        <li><button>More</button></li>
-                        <li><button>Cart</button></li>
-                        <li><button>Wallet</button></li>
-                        </div>
-                    </ul>
-                </nav>
-            </header>
+        <>
+        <div className='login-header'>
+            <NavBar/>
         </div>
-        <main>
+        <div className='login-page-wrapper'>
+        <main className='login-main'>
                 <div className='login-container'>
                     <h3>Login/SignUp</h3>
                     <table>
@@ -37,12 +24,13 @@ function LoginPage(){
                     </table>
                     <button>Login</button>
                     <ul>
-                        <li>New User ? SignUp</li>
+                        <li>New User ? <Link to={'/register'}>Register</Link></li>
                         <li>Forgot Password ?</li>
                     </ul>
                 </div>
         </main>
         </div>
+        </>
     )
 }
 

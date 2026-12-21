@@ -15,83 +15,9 @@ body{
     background-color: #FAF9F6;
 }
 
-
-.header-wrapper{
-    padding: 20px;
-    border-radius: 10px;
-    width: 100%;
-    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
-}
-
-.header-wrapper header nav ul{
-    list-style: none;
-    display: flex;
-    gap: 5px;
-    flex-wrap: wrap;
-    justify-content: space-between;
-}
-
-.header-wrapper header nav ul li button{
-    padding: 3px 7px;
-    background-color: transparent;
-    border: 1px solid transparent;
-    border-radius: 10px;
-    cursor: pointer;
-}
-.header-wrapper header nav ul li button a{
-    text-decoration: none;
-}
-
-
 .login-modal{
     margin: 20px;
     display: none;
-}
-
-.desktop-nav-items{
-    display: flex;
-    flex-direction: row;
-    gap: 10px;
-}
-
-
-.header-wrapper header nav ul li:hover{
-    cursor: pointer;
-
-}
-
-.nav-search-bar{
-    min-width: 50%;
-    width: 500px;
-    padding:5px 0 5px 10px;
-    border: 1px solid blue;
-    border-radius: 10px;
-    outline: none;
-}
-
-.logo{
-    margin-bottom:10px;
-    color: blue;
-}
-
-.categories-container{
-    padding: 20px;
-}
-
-.categories ul{
-    display: flex;
-    flex-direction: row;
-    gap: 10px;
-    list-style: none;
-    justify-content: baseline;
-}
-
-.categories ul li{
-    border-bottom: 2px solid transparent;
-}
-
-.categories ul li:hover{
-    border-bottom: 2px solid blue;
 }
 
 main h3{
@@ -100,41 +26,6 @@ main h3{
 
 .products-container{
     padding: 20px;
-}
-
-/* .horizontal-line{
-    width: 100vw;
-    border-bottom: 1px solid black;
-} */
-
-/*Mobile Site*/
-@media screen and (max-width:750px){
-    .nav-search-bar{
-    width: 100%;
-    padding:5px 0 5px 10px;
-    border: 1px solid blue;
-}
-.header-wrapper header nav ul{
-    justify-content: space-evenly;
-}
-.categories ul{
-    overflow-x: auto;
-    justify-content: space-around;
-}
-.categories ul::-webkit-scrollbar{
-    display: none;
-}
-main h3{
-    font-size: medium;
-}
-.header-wrapper header nav ul li button{
-    padding: 3px 7px;
-    background-color: transparent;
-    border: 1px solid black;
-    border-radius: 10px;
-    margin: 5px;
-}
-   
 }
 
 .footer-container{
