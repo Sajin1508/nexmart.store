@@ -37,7 +37,7 @@ body{
     flex-direction: column;
     align-items: center;
     width: 100%;
-    margin-top:100px;
+    margin-top:20px;
 }
 
 .login-container ul{
@@ -50,6 +50,8 @@ body{
     border: 1px solid blue;
     outline: none;
     margin: 10px;
+    padding: 5px;
+    font-size: 16px;
     border-radius: 10px;
     font-size: 14px;
 }
@@ -63,8 +65,14 @@ body{
 }
 
 .login-container{
-    width: 90%;
     margin-top: 20px;
+}
+
+@media screen and (max-width:750px) {
+    .login-container{
+        width: 100%;
+    }
+   
 }
 
 .login-container ul li a{

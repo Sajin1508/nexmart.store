@@ -13,18 +13,21 @@ function LoginPage(){
                 <div className='login-container'>
                     <h3>Login/SignUp</h3>
                     <table>
+                    <tbody>
                       <tr>
                         <td><label>Phone/Email : </label></td>
-                       <td><input type='text'/></td>
+                       <td><input type='text' placeholder='Email/Phone'/></td>
                       </tr>
                       <tr>
                         <td><label>Password : </label></td>
-                        <td><input type='password'/></td>
+                        <td><input type='password' placeholder='Password'/></td>
                       </tr>
+                    </tbody>
                     </table>
+                    
                     <button>Login</button>
                     <ul>
-                        <li>New User ? <Link to={'/register'}>Register</Link></li>
+                        <li>New User ? <Link to={'/register'}>Signup</Link></li>
                         <li>Forgot Password ?</li>
                     </ul>
                 </div>
