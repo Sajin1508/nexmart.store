@@ -28,14 +28,26 @@ body{
 }
 
 .header-wrapper header nav ul li button{
-    padding: 3px 7px;
-    background-color: transparent;
+   
+    
     border: 1px solid transparent;
     border-radius: 10px;
     cursor: pointer;
 }
 .header-wrapper header nav ul li button a{
     text-decoration: none;
+    border-radius: 10px;
+    padding: 5px 7px;
+    color: white;
+    background-color: blue;
+}
+.header-wrapper header nav ul li button a:hover{
+    background-color: blue;
+    padding: 5px 7px;
+    border-radius: 10px;
+}
+.header-wrapper header nav ul li button a:visited{
+    color: black;
 }
 
 .desktop-nav-items{
@@ -108,11 +120,7 @@ main h3{
     font-size: medium;
 }
 .header-wrapper header nav ul li button{
-    padding: 3px 7px;
-    background-color: transparent;
-    border: 1px solid black;
     border-radius: 10px;
-    margin: 5px;
 }
    
 }

@@ -1,4 +1,5 @@
 import express from 'express'
+import products from './utils/products.mjs';
 
 const app = express();
 const PORT = 3000;
